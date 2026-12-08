@@ -1,5 +1,9 @@
 {
-  "version": "6.7.0",
-  "notes": ["변환 · GIF 만들기 · 링크 정리 · QR 코드 · 레시피 정리가 추가됐어요"],
-  "url": "https://seed-tree.tistory.com/600"
+  "version": "6.8.0",
+  "notes": [
+    "변환 형식이 65개로 늘었고, 움직이는 WEBP·APNG도 만들 수 있어요",
+    "영상에서 소리만 뽑고, 여러 파일을 순서대로 바꿀 수 있어요",
+    "짧은 주소 만들기가 추가됐어요 (선택 기능, 기본 꺼짐)"
+  ],
+  "url": "https://seed-tree.tistory.com/629"
 }
